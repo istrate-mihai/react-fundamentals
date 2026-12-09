@@ -1,5 +1,5 @@
 // src/lessons/02-lists-keys
-import { useState } from "react";
+import { useState, useId } from "react";
 
 function Row({ label }) {
   const [checked, setChecked] = useState(false);
